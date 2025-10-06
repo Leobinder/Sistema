@@ -1,0 +1,129 @@
+2025-09-19 11:54:03,699 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:03,721 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:10,727 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:10,750 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:14,300 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:14,314 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:15,379 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:15,392 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:16,450 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:16,466 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:17,901 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:17,920 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:18,484 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:18,498 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:20,071 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:20,085 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:21,247 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:21,263 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:22,207 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:22,226 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:23,112 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:23,128 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:24,966 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:24,986 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:25,970 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:25,991 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:26,821 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:26,837 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:27,523 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:27,537 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:28,188 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:28,209 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:28,437 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:28,461 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:29,208 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:29,230 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:29,665 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:29,686 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:30,177 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:30,198 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 11:54:30,902 - INFO - Dados carregados com sucesso.
+2025-09-19 11:54:30,914 - INFO - C�lculos de controle de estoque realizados.
+2025-09-19 13:52:57,564 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 13:52:59,543 - DEBUG - Adding TBB (C:\Users\lbinder\AppData\Local\Programs\Python\Python313\Lib\site-packages\prophet\stan_model\cmdstan-2.33.1\stan\lib\stan_math\lib\tbb) to PATH
+2025-09-19 13:52:59,614 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 13:52:59,614 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 13:53:21,946 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 13:53:22,100 - DEBUG - TBB already found in load path
+2025-09-19 13:53:22,113 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 13:53:22,114 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 13:53:25,015 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 13:53:25,110 - DEBUG - TBB already found in load path
+2025-09-19 13:53:25,115 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 13:53:25,115 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 13:53:27,937 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 13:53:28,038 - DEBUG - TBB already found in load path
+2025-09-19 13:53:28,045 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 13:53:28,045 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 14:05:54,125 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 14:05:55,777 - DEBUG - TBB already found in load path
+2025-09-19 14:05:55,840 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 14:05:55,841 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 14:07:37,394 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 14:07:38,207 - DEBUG - TBB already found in load path
+2025-09-19 14:07:38,226 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 14:07:38,227 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 14:07:40,165 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 14:07:40,264 - DEBUG - TBB already found in load path
+2025-09-19 14:07:40,269 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 14:07:40,269 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 14:39:45,163 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 14:39:46,541 - DEBUG - TBB already found in load path
+2025-09-19 14:39:46,577 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 14:39:46,577 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 14:41:41,801 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 14:41:41,912 - DEBUG - TBB already found in load path
+2025-09-19 14:41:41,918 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 14:41:41,918 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 14:41:45,615 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 14:41:45,725 - DEBUG - TBB already found in load path
+2025-09-19 14:41:45,735 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 14:41:45,735 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 14:41:47,359 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 14:41:47,470 - DEBUG - TBB already found in load path
+2025-09-19 14:41:47,477 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 14:41:47,477 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 14:41:53,097 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 14:41:53,201 - DEBUG - TBB already found in load path
+2025-09-19 14:41:53,206 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 14:41:53,207 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 14:42:11,704 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 14:42:11,893 - DEBUG - TBB already found in load path
+2025-09-19 14:42:11,901 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 14:42:11,901 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 14:42:15,127 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 14:42:15,271 - DEBUG - TBB already found in load path
+2025-09-19 14:42:15,284 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 14:42:15,285 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 14:44:54,444 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 14:44:55,186 - DEBUG - TBB already found in load path
+2025-09-19 14:44:55,207 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 14:44:55,207 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 14:44:56,293 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 14:44:56,418 - DEBUG - TBB already found in load path
+2025-09-19 14:44:56,426 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 14:44:56,426 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-19 15:45:58,596 - DEBUG - cmd: where.exe tbb.dll
+cwd: None
+2025-09-19 15:45:59,824 - DEBUG - TBB already found in load path
+2025-09-19 15:45:59,848 - INFO - Disabling yearly seasonality. Run prophet with yearly_seasonality=True to override this.
+2025-09-19 15:45:59,848 - INFO - Disabling daily seasonality. Run prophet with daily_seasonality=True to override this.
+2025-09-21 00:47:11,751 - ERROR - Erro ao carregar dados: [Errno 2] No such file or directory: 'estoque_com_historico.csv'
+2025-09-21 00:47:13,852 - ERROR - Erro ao carregar dados: [Errno 2] No such file or directory: 'estoque_com_historico.csv'
